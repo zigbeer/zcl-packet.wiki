@@ -3,8 +3,8 @@
 
 The **zcl-packet** is the packet builder and parser for ZigBee application layer ZCL commands and responses defined by [_ZigBee Cluster Library Specification_](http://www.zigbee.org/download/standards-zigbee-cluster-library/).  
 
-<br />
 <a name="ZCL"></a>
+<br />
 ## 2. ZigBee Cluster Library  
 
 ZCL is a set of clusters and cross-cluster commands defined by the ZigBee Alliance to speed the development and standardization of public profiles. With ZCL, manufacturers are able to quickly build ZigBee products with consistency and compatibility.  
@@ -19,14 +19,14 @@ Each attribute in a cluster may be read from, written to, and reported over-the-
   
 ZCL divides applications into a number of functional domains, such as General, Closures, HVAC, and Lighting. Each functional domain includes a group of well-defined clusters. Commands of these specific clusters are called the *ZCL functional*. ZigBee public profiles use clusters from these functional domains to describe the character and behavior of different kinds of devices.  
 
-<br />
 <a name="Installation"></a>
+<br />
 ## 3. Installation  
 
 > $ npm install zcl-packet --save
 
-<br />
 <a name="Usage"></a>
+<br />
 ## 4. Usage  
 
 Require this module:
