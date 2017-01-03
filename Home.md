@@ -41,7 +41,7 @@ Using `.frame()` and `.parse()` methods to build and parse ZCL packets is quite 
 
 ```js
 var zclBuf = zcl.frame({ frameType: 0, manufSpec: 0, direction: 0, disDefaultRsp: 0 },
-                       0, 0, 'read', [ attrId: 0x0001, ... ]);
+                         0, 0, 'read', [ attrId: 0x0001, ... ]);
 ```
 
 * Parse a ZCL raw packet into an object  
