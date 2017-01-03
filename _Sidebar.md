@@ -3,9 +3,9 @@
 **[[3. Installation | Home#Installation]]**  
 **[[4. Usage | Home#Usage]]**  
 **[[5. APIs]]**  
-- [.frame()](#API_frame)  
-- [.parse()](#API_parse)  
-- [.header()](#API_header)  
+- [.frame()](5. APIs#API_frame)  
+- [.parse()](5. APIs#API_parse)  
+- [.header()](5. APIs#API_header)  
 
 **[[6. Appendix]]**  
 - **[[6.1 ZCL Foundation Command Reference Table | 6. Appendix#FoundCmdTbl]]**  
